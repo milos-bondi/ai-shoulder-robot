@@ -1,0 +1,43 @@
+# Ambienti Virtuali
+venv/
+env/
+.env
+
+# Python Cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# MacOS
+.DS_Store
+
+# File Locali Generati dal Robot (Privacy)
+robot_memory.db
+audio_dir/
+vision_dir/
+temp/
+logs/
+*.mp3
+*.jpg
+*.wav
+
+# IDE e Editor
+.vscode/
+.idea/

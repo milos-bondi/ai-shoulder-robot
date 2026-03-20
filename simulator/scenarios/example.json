@@ -1,0 +1,7 @@
+[
+  {"time": 1.0, "command": "/world room cucina"},
+  {"time": 2.0, "command": "/world add_person Mario"},
+  {"time": 3.0, "command": "/event Mario ha fatto cadere una pentola"},
+  {"time": 7.0, "command": "Cos'è successo Mario?"},
+  {"time": 13.0, "command": "/world noise 0.9"}
+]
